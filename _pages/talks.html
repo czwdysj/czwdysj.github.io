@@ -1,0 +1,14 @@
+---
+layout: archive
+title: "学术报告"
+permalink: /talks/
+author_profile: true
+---
+
+{% if site.talks.size == 0 %}
+  <p>学术报告待更新。</p>
+{% endif %}
+
+{% for post in site.talks reversed %}
+  {% include archive-single-talk.html %}
+{% endfor %}

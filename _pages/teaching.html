@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "教学"
+permalink: /teaching/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% if site.teaching.size == 0 %}
+  <p>教学经历待更新。</p>
+{% endif %}
+
+{% for post in site.teaching reversed %}
+  {% include archive-single.html %}
+{% endfor %}
