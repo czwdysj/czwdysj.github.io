@@ -1,4 +1,4 @@
-# 个人学术主页
+# 曹志伟的技术主页
 
 使用 [Academic Pages](https://github.com/academicpages/academicpages.github.io) 的 Jekyll 模板构建，采用 [MIT 许可证](LICENSE)。
 
@@ -6,30 +6,22 @@
 
 | 内容 | 文件或目录 |
 | --- | --- |
-| 姓名、简介、单位、邮箱、头像和学术账号 | `_config.yml` |
-| 首页自我介绍与研究方向 | `_pages/about.md` |
-| 教育与研究经历 | `_pages/cv.md` |
-| 论文 | `_publications/` |
-| 研究项目 | `_portfolio/` |
-| 学术报告与教学 | `_talks/` 与 `_teaching/` |
+| 姓名、简介、学校、邮箱和头像 | `_config.yml` |
+| 个人简介、教育背景、实习、项目和竞赛经历 | `_pages/about.md` |
+| 技术博客文章 | `_posts/` |
 | 导航栏 | `_data/navigation.yml` |
 
-将头像放在 `images/` 中，然后把 `author.avatar` 改成文件名。简历 PDF 可放入 `files/`，并在 `_config.yml` 中设置 `author.cv: "/files/cv.pdf"`。
+将头像放在 `images/` 中，然后把 `author.avatar` 改成文件名。
 
-论文等栏目每条使用一个 Markdown 文件。以下是 `_publications/` 下的元数据格式，添加真实论文时请替换标题、日期与期刊信息。
+在 `_posts/` 中新增 `YYYY-MM-DD-article-slug.md` 即可发布博文。将日期和文件名替换为文章的实际发布日期和英文短名。
 
-```yaml
+```markdown
 ---
-title: "论文标题"
-collection: publications
-category: manuscripts
-date: 2026-01-01
-venue: "期刊名称"
-paperurl: "https://doi.org/你的论文DOI"
+title: "文章标题"
 ---
+
+文章正文写在这里。
 ```
-
-会议论文使用 `category: conferences`，著作使用 `category: books`。
 
 ## 本地预览
 

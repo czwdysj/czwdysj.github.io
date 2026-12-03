@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "zh-CN"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "个人学术主页"
+title                    : "曹志伟的技术主页"
 title_separator          : "-"
 name                     : &name "ZhiWei Cao"
-description              : &description "个人blog主页。"
+description              : &description "曹志伟的个人技术网站，记录教育背景、技术实践和开发笔记。"
 url                      : "https://czwdysj.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "czwdysj/czwdysj.github.io"
@@ -23,13 +23,13 @@ repository               : "czwdysj/czwdysj.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : *name
+  name             : "曹志伟 · ZhiWei Cao"
   pronouns         : # example: "she/her"  
-  bio              :
+  bio              : "电子信息硕士研究生，关注大模型推理与部署。"
   location         :
-  employer         :
+  employer         : "北京航空航天大学"
   uri              : # URL
-  email            :
+  email            : "3027083507@qq.com"
   cv               : # e.g. "/files/cv.pdf"
 
   # Academic websites
@@ -172,6 +172,11 @@ exclude:
   - .github
   - .jekyll-assets-cache
   - .sass-cache
+  - _pages/cv.md
+  - _pages/portfolio.html
+  - _pages/publications.html
+  - _pages/talks.html
+  - _pages/teaching.html
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
