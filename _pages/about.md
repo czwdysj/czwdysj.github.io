@@ -12,7 +12,7 @@ redirect_from:
 
 **Welcome to my website!**
 
-关注ai infra领域  这是我的技术博客网站 欢迎交流讨论
+关注ai infra领域  这是我的技术博客网站 欢迎讨论交流~
 
 ## 教育背景
 
