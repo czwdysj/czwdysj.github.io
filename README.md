@@ -7,7 +7,8 @@
 | 内容 | 文件或目录 |
 | --- | --- |
 | 姓名、简介、学校、邮箱和头像 | `_config.yml` |
-| 个人简介、教育背景、实习、项目和竞赛经历 | `_pages/about.md` |
+| 网站简介、实习、项目和竞赛经历 | `_pages/about.md` |
+| 教育背景、成绩与奖项 | `_data/education.yml` |
 | 技术博客文章 | `_posts/` |
 | 导航栏 | `_data/navigation.yml` |
 

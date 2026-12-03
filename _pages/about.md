@@ -16,13 +16,22 @@ redirect_from:
 
 ## 教育背景
 
-### 北京航空航天大学
-
-电子信息 · 硕士研究生 · 2025.09 至 2028.06（预计）
-
-### 大连理工大学
-
-电子信息 · 工学学士 · 2021.09 至 2025.06
+<div class="education">
+{% for entry in site.data.education %}
+  <div class="education__entry">
+    <div class="education__heading">
+      <h3 class="education__school">{{ entry.school | escape }}</h3>
+      <p class="education__degree">{{ entry.degree | escape }}</p>
+      <p class="education__dates">{{ entry.dates | escape }}</p>
+    </div>
+    <ul class="education__details">
+      {% for detail in entry.details %}
+      <li>{{ detail | escape }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endfor %}
+</div>
 
 ## 实习经历
 

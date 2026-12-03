@@ -26,8 +26,8 @@ author:
   name             : *name
   pronouns         : # example: "she/her"  
   bio              :
-  location         :
-  employer         :
+  location         : "北京，中国"
+  employer         : "北京航空航天大学"
   uri              : # URL
   email            : "3027083507@qq.com"
   cv               : # e.g. "/files/cv.pdf"

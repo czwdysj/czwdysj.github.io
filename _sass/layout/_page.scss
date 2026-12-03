@@ -107,6 +107,62 @@
   }
 }
 
+.page__content .education {
+  &__entry + .education__entry {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  &__heading {
+    display: grid;
+    gap: 0.2rem 0.75rem;
+    align-items: baseline;
+
+    @include breakpoint($large) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+
+      .education__school {
+        grid-area: 1 / 2;
+        text-align: center;
+      }
+
+      .education__degree {
+        grid-area: 1 / 3;
+        text-align: right;
+      }
+
+      .education__dates {
+        grid-area: 1 / 1;
+      }
+    }
+
+    h3,
+    p {
+      margin: 0;
+    }
+
+    h3 {
+      font-size: 1rem;
+    }
+
+    p {
+      font-size: 0.875rem;
+    }
+  }
+
+  &__dates {
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__details {
+    margin: 0.4rem 0 0;
+    padding-inline-start: 1.2em;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+}
+
 .page__content,
 .archive {
   :is(h1, h2, h3, h4, h5, h6)[id] {
