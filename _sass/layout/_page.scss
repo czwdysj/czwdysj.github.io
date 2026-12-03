@@ -107,56 +107,50 @@
   }
 }
 
-.page__content .education {
-  &__entry + .education__entry {
-    margin-top: 1rem;
-    padding-top: 1rem;
+.page__content .profile-history {
+  &__entry + .profile-history__entry {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
     border-top: 1px solid var(--global-border-color);
   }
 
   &__heading {
     display: grid;
-    gap: 0.2rem 0.75rem;
+    gap: 0.2rem 1rem;
     align-items: baseline;
 
-    @include breakpoint($large) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+    @include breakpoint($medium) {
+      grid-template-columns: minmax(0, 1fr) auto;
 
-      .education__school {
+      .profile-history__subtitle {
+        grid-column: 1 / -1;
+      }
+
+      .profile-history__dates {
         grid-area: 1 / 2;
-        text-align: center;
+        text-align: end;
       }
-
-      .education__degree {
-        grid-area: 1 / 3;
-        text-align: right;
-      }
-
-      .education__dates {
-        grid-area: 1 / 1;
-      }
-    }
-
-    h3,
-    p {
-      margin: 0;
     }
 
     h3 {
-      font-size: 1rem;
+      margin: 0;
+      font-size: 1.125rem;
+      line-height: 1.35;
     }
 
     p {
+      margin: 0;
+      font-size: 0.9375rem;
+    }
+
+    .profile-history__dates {
       font-size: 0.875rem;
+      font-variant-numeric: tabular-nums;
     }
   }
 
-  &__dates {
-    font-variant-numeric: tabular-nums;
-  }
-
   &__details {
-    margin: 0.4rem 0 0;
+    margin: 0.6rem 0 0;
     padding-inline-start: 1.2em;
     font-size: 0.9375rem;
     line-height: 1.6;
