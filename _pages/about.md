@@ -12,7 +12,7 @@ redirect_from:
 
 **Welcome to my website!**
 
-北航在读电子信息研究生 关注ai infra领域  这是我的技术博客网站 欢迎交流讨论
+关注ai infra领域  这是我的技术博客网站 欢迎交流讨论
 
 ## 教育背景
 
