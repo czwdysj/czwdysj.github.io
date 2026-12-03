@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "个人简介"
+title: "网站简介"
 author_profile: true
 redirect_from:
   - /about/
@@ -10,7 +10,9 @@ redirect_from:
   - /portfolio/
 ---
 
-我是曹志伟，目前在北京航空航天大学攻读电子信息硕士，关注大模型推理、部署和性能优化。我在这里记录技术笔记和项目实践。
+**Welcome to my website!**
+
+北航在读电子信息研究生 关注ai infra领域  这是我的技术博客网站 欢迎交流讨论
 
 ## 教育背景
 

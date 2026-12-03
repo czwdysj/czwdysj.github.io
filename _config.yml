@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "zh-CN"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "曹志伟的技术主页"
+title                    : "Vian Cao 的技术主页"
 title_separator          : "-"
-name                     : &name "ZhiWei Cao"
-description              : &description "曹志伟的个人技术网站，记录教育背景、技术实践和开发笔记。"
+name                     : &name "Vian Cao"
+description              : &description "Vian Cao 的个人技术博客，关注 AI Infra。"
 url                      : "https://czwdysj.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "czwdysj/czwdysj.github.io"
@@ -22,12 +22,12 @@ repository               : "czwdysj/czwdysj.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "曹志伟 · ZhiWei Cao"
+  avatar           : "vian-cao-avatar.png"
+  name             : *name
   pronouns         : # example: "she/her"  
-  bio              : "电子信息硕士研究生，关注大模型推理与部署。"
+  bio              :
   location         :
-  employer         : "北京航空航天大学"
+  employer         :
   uri              : # URL
   email            : "3027083507@qq.com"
   cv               : # e.g. "/files/cv.pdf"

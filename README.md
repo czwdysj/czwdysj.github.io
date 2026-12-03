@@ -1,4 +1,4 @@
-# 曹志伟的技术主页
+# Vian Cao 的技术主页
 
 使用 [Academic Pages](https://github.com/academicpages/academicpages.github.io) 的 Jekyll 模板构建，采用 [MIT 许可证](LICENSE)。
 
