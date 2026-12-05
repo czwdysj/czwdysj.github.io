@@ -1,0 +1,32 @@
+{% assign history_lang = page.lang | default: site.locale %}
+{% assign history_labels = site.data.locales[history_lang] %}
+
+<h2 id="education">{{ history_labels.education }}</h2>
+
+<div class="profile-history">
+{% for entry in site.data.education[history_lang] %}
+  <article class="profile-history__entry">
+    <div class="profile-history__heading">
+      <h3>{{ entry.school | escape }}</h3>
+      <p class="profile-history__subtitle">{{ entry.degree | escape }}</p>
+      <p class="profile-history__dates">{{ entry.dates | escape }}</p>
+    </div>
+    <ul class="profile-history__details">
+      {% for detail in entry.details %}
+      <li>{{ detail | escape }}</li>
+      {% endfor %}
+    </ul>
+  </article>
+{% endfor %}
+</div>
+
+<h2 id="internship">{{ history_labels.internship }}</h2>
+
+<div class="profile-history">
+  <article class="profile-history__entry">
+    <div class="profile-history__heading">
+      <h3>sunmmio</h3>
+      <p class="profile-history__subtitle">{{ history_labels.internship_role }}</p>
+    </div>
+  </article>
+</div>

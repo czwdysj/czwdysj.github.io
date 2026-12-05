@@ -1,0 +1,18 @@
+{% assign sitemap_lang = page.lang | default: site.locale %}
+{% assign sitemap_labels = site.data.locales[sitemap_lang] %}
+<ul>
+{% for link in site.data.navigation[sitemap_lang] %}
+  <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+{% endfor %}
+</ul>
+
+{% assign showed_posts = false %}
+{% for post in site.posts %}
+  {% assign post_lang = post.lang | default: site.locale %}
+  {% if post_lang != sitemap_lang %}{% continue %}{% endif %}
+  {% unless showed_posts %}
+    <h2>{{ sitemap_labels.blog_posts }}</h2>
+    {% assign showed_posts = true %}
+  {% endunless %}
+  {% include archive-single.html %}
+{% endfor %}

@@ -1,6 +1,13 @@
-main:
-  - title: "首页"
+en-US:
+  - title: "Home"
     url: /
 
   - title: "Blog"
     url: /blog/
+
+zh-CN:
+  - title: "首页"
+    url: /zh/
+
+  - title: "Blog"
+    url: /zh/blog/

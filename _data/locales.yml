@@ -1,0 +1,41 @@
+en-US:
+  alternate_lang: zh-CN
+  alternate_label: 中文
+  switch_language: Switch to Chinese
+  navigation_label: Main navigation
+  more_navigation: More navigation
+  dark_mode: Dark mode
+  toggle_theme: Switch color theme
+  education: Education
+  internship: Internship
+  internship_role: AI Infrastructure Excellence Intern
+  empty_blog: No posts yet.
+  blog_posts: Blog posts
+  built_with: Built with
+  conjunction: and
+  sitemap_label: Sitemap
+  sitemap_url: /sitemap/
+
+zh-CN:
+  title: Vian Cao 的技术主页
+  description: Vian Cao 的个人技术博客，关注 AI Infra。
+  alternate_lang: en-US
+  alternate_label: English
+  switch_language: 切换到英文
+  navigation_label: 主导航
+  more_navigation: 更多导航
+  dark_mode: 深色模式
+  toggle_theme: 切换明暗模式
+  education: 教育背景
+  internship: 实习经历
+  internship_role: AI Infra 卓越实习生
+  empty_blog: 技术文章待更新。
+  blog_posts: 博客文章
+  built_with: 基于
+  conjunction: 和
+  built_suffix: 构建
+  sitemap_label: 网站地图
+  sitemap_url: /zh/sitemap/
+  bio: 北航在读电子信息研究生
+  location: 北京，中国
+  employer: 北京航空航天大学

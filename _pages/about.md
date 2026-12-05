@@ -1,6 +1,7 @@
 ---
 permalink: /
-title: "网站简介"
+title: "About"
+alternate: /zh/
 author_profile: true
 redirect_from:
   - /about/
@@ -12,34 +13,6 @@ redirect_from:
 
 **Welcome to my website!**
 
-关注ai infra领域  这是我的技术博客网站 欢迎讨论交流~
+I write about AI infrastructure and share what I learn along the way. Feel free to reach out and discuss~
 
-## 教育背景
-
-<div class="profile-history">
-{% for entry in site.data.education %}
-  <article class="profile-history__entry">
-    <div class="profile-history__heading">
-      <h3>{{ entry.school | escape }}</h3>
-      <p class="profile-history__subtitle">{{ entry.degree | escape }}</p>
-      <p class="profile-history__dates">{{ entry.dates | escape }}</p>
-    </div>
-    <ul class="profile-history__details">
-      {% for detail in entry.details %}
-      <li>{{ detail | escape }}</li>
-      {% endfor %}
-    </ul>
-  </article>
-{% endfor %}
-</div>
-
-## 实习经历
-
-<div class="profile-history">
-  <article class="profile-history__entry">
-    <div class="profile-history__heading">
-      <h3>sunmmio</h3>
-      <p class="profile-history__subtitle">AI Infra 卓越实习生</p>
-    </div>
-  </article>
-</div>
+{% include home-history.html %}

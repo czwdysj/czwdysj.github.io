@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "zh-CN"
+locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Vian Cao 的技术主页"
+title                    : "Vian Cao’s Tech Blog"
 title_separator          : "-"
 name                     : &name "Vian Cao"
-description              : &description "Vian Cao 的个人技术博客，关注 AI Infra。"
+description              : &description "Vian Cao’s personal blog about AI infrastructure."
 url                      : "https://czwdysj.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "czwdysj/czwdysj.github.io"
@@ -25,9 +25,9 @@ author:
   avatar           : "vian-cao-avatar.png"
   name             : *name
   pronouns         : # example: "she/her"  
-  bio              : "北航在读电子信息研究生"
-  location         : "北京，中国"
-  employer         : "北京航空航天大学"
+  bio              : "Master’s student in Electronic Information at Beihang University"
+  location         : "Beijing, China"
+  employer         : "Beihang University"
   uri              : # URL
   email            : "3027083507@qq.com"
   cv               : # e.g. "/files/cv.pdf"

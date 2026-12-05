@@ -1,12 +1,29 @@
-- school: 北京航空航天大学
-  degree: 电子信息 · 硕士研究生
-  dates: 2025.09–2028.06（预计）
-  details:
-    - 专业绩点 Top 10% · 国家发明专利 · 学业奖学金
+en-US:
+  - school: Beihang University
+    degree: Master’s student in Electronic Information
+    dates: Sep 2025 – Jun 2028 (expected)
+    details:
+      - Top 10% by GPA · Chinese invention patent · Graduate Academic Scholarship
 
-- school: 大连理工大学
-  degree: 电子信息 · 工学学士
-  dates: 2021.09–2025.06
-  details:
-    - 专业绩点 Top 20% · 学习奖学金
-    - 全国大学生数学竞赛一等奖 · 美国大学生数学建模竞赛 H 奖 · 全国大学生数学建模竞赛二等奖
+  - school: Dalian University of Technology
+    degree: B.Eng. in Electronic Information
+    dates: Sep 2021 – Jun 2025
+    details:
+      - Top 20% by GPA · Academic Scholarship
+      - First Prize, National College Student Mathematics Competition
+      - Honorable Mention, Mathematical Contest in Modeling (MCM)
+      - Second Prize, China Undergraduate Mathematical Contest in Modeling (CUMCM)
+
+zh-CN:
+  - school: 北京航空航天大学
+    degree: 电子信息 · 硕士研究生
+    dates: 2025.09–2028.06（预计）
+    details:
+      - 专业绩点 Top 10% · 国家发明专利 · 学业奖学金
+
+  - school: 大连理工大学
+    degree: 电子信息 · 工学学士
+    dates: 2021.09–2025.06
+    details:
+      - 专业绩点 Top 20% · 学习奖学金
+      - 全国大学生数学竞赛一等奖 · 美国大学生数学建模竞赛 H 奖 · 全国大学生数学建模竞赛二等奖
